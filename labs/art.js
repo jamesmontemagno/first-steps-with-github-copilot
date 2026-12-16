@@ -1,5 +1,7 @@
 // Hand-drawn SVG scenes. No screenshots, no dependencies, theme-aware through CSS variables.
 
+import { defaultModel } from "./shared.js";
+
 const W = 640;
 
 function svg(height, title, body) {
@@ -222,8 +224,8 @@ const scenes = {
     <text class="t-sm mut" x="62" y="152">Ask anything or paste a URL. Use / for commands, &amp; sessions, # issues…</text>
     <text class="t-sm mut" x="62" y="194">+</text>
     <text class="t-sm txt" x="86" y="194">Interactive</text>
-    <text class="t-sm txt" x="168" y="194">Auto · Balance</text>
-    <text class="t-sm txt" x="272" y="194">Default agent</text>
+    <text class="t-sm txt" x="168" y="194">${defaultModel}</text>
+    <text class="t-sm txt" x="416" y="194">Default agent</text>
     <circle class="send" cx="574" cy="188" r="14"/>
     <path class="sendGlyph" d="M574 182v12M569 187l5-5 5 5"/>
     <g class="mut">

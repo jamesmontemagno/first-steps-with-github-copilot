@@ -1,6 +1,7 @@
+export const defaultModel = "Copilot Fusion - Standard";
+
 export const models = [
-  ["GPT-6-Luna", "Recommended"],
-  ["Auto", "Balanced backup"],
+  [defaultModel, "Recommended default"],
   ["Your choice", "See active models", "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"]
 ];
 
@@ -33,6 +34,10 @@ export function icon(name) {
 
 export function prompt(text, label = "Send this prompt") {
   return `<div class="prompt-card"><div class="prompt-label">${icon("ship")} ${label}</div><code>${text}</code><button class="copy-button" type="button">Copy prompt</button></div>`;
+}
+
+export function cmd(text) {
+  return `<span class="cmd"><code>${text}</code><button class="cmd-copy" type="button" aria-label="Copy command">Copy</button></span>`;
 }
 
 export function check(task, title, detail = "") {
@@ -84,5 +89,5 @@ export function numberSections(sections) {
 }
 
 export function modelPanel() {
-  return `<div class="model-panel"><strong>Recommended model order</strong><ol>${models.map(([name, reasoning, href]) => `<li><span>${name}</span><small>${href ? `<a href="${href}" target="_blank" rel="noopener">${reasoning}</a>` : reasoning}</small></li>`).join("")}</ol><small class="model-note">Availability depends on your plan, organization policy, and product version. Use the first option you can select.</small></div>`;
+  return `<div class="model-panel"><strong>Recommended model order</strong><ol>${models.map(([name, reasoning, href]) => `<li><span>${name}</span><small>${href ? `<a href="${href}" target="_blank" rel="noopener">${reasoning}</a>` : reasoning}</small></li>`).join("")}</ol><small class="model-note">Availability depends on your plan, organization policy, and product version.</small></div>`;
 }

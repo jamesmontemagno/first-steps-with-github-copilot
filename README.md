@@ -14,7 +14,7 @@ Choose a product from the switcher in the header. Each product has its own maint
 | **CLI** | `/model`, `/diff` on every change, `/init`, publishing by prompt or by hand, `c` to add an issue to chat, parallel sessions via the left-arrow side panel, `/worktree`, `!` shell commands, Plan mode, `/context`, `/resume` and `copilot --resume`, optional `/remote`, `/pr create`, `/pr agentmerge`, then `/delegate` |
 | **VS Code** | Built-in Copilot plus the GitHub Pull Requests and Issues extension, integrated browser with element picking, `/init` custom instructions, bottom-right context inspection, tests before Git init, Git integration publish and diffs, `/plan` prompts, GitHub MCP, `+` new sessions, PR creation/review/merge |
 
-The shared model preference order is **GPT-6-Luna** (recommended), **Auto** (balanced backup), then [your choice from the active models list](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing).
+**Copilot Fusion - Standard** is the recommended default for every lab route, or you can [choose another available model](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing).
 
 When capturing project instructions, run `/init create simple rules for the project`. Include the request text after `/init` to avoid the app's "Command input required" error.
 

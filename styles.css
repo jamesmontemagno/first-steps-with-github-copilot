@@ -321,6 +321,9 @@ svg.spark { width: 1em; height: 1em; fill: currentColor; display: block; }
 .prompt-label span { color: #a371f7; }.prompt-card code { color: #d9e1eb; font: 11px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; white-space: normal; }
 .copy-button { position: absolute; right: 12px; top: 12px; padding: 5px 8px; color: #8b949e; background: #21262d; border: 1px solid #30363d; border-radius: 5px; font-size: 9px; cursor: pointer; }
 .copy-button:hover { color: #fff; border-color: #8b949e; }
+.cmd { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.cmd-copy { padding: 1px 6px; color: var(--subtle); background: var(--surface); border: 1px solid var(--border); border-radius: 4px; font: 600 9px ui-monospace, monospace; cursor: pointer; }
+.cmd-copy:hover { color: var(--text); border-color: var(--purple); }
 
 .tour-start { padding-bottom: 58px; }
 .route { display: flex; align-items: center; margin-top: 38px; color: var(--subtle); font: 600 9px ui-monospace, monospace; text-transform: uppercase; letter-spacing: .09em; }
