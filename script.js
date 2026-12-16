@@ -102,8 +102,8 @@ function render() {
     check.checked = saved.has(check.dataset.task);
     check.addEventListener("change", updateProgress);
   });
-  document.querySelectorAll(".copy-button").forEach((button) => button.addEventListener("click", async () => {
-    const text = button.closest(".prompt-card").querySelector("code").textContent.trim();
+  document.querySelectorAll(".copy-button, .cmd-copy").forEach((button) => button.addEventListener("click", async () => {
+    const text = button.closest(".prompt-card, .cmd").querySelector("code").textContent.trim();
     const original = button.textContent;
     try { await navigator.clipboard.writeText(text); button.textContent = "Copied!"; } catch { button.textContent = "Copy failed"; }
     setTimeout(() => { button.textContent = original; }, 1400);
